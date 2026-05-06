@@ -39,12 +39,6 @@ body{
      
 }
 
-.container__caixa{
-    margin-left: 0;
-    margin-right: 0;
-    margin-top: 10rem;
-    margin-bottom: 10rem;
-}
 
 .container__titulo{
     font-size: 1.75rem;
@@ -68,4 +62,60 @@ body{
     margin-bottom: 1rem;
 }
 
+.container__botao__secundario{
+    background-color: transparent;
+    border: 2px solid var(--branco-pricipal);
+}
+
+.secundario{
+    align-items: center;
+    margin: 0 10rem;
+
+}
+
+.secumdario_imagem{
+    width: 70%;
+
+}
+
+.container__descricao{
+    padding: 2rem;
+
+}
+
+.descricao__titulo{
+    font-size: 3rem;
+    color: var(--branco-pricipal);
+    margin-bottom: 0.1rem;
+}
+ 
+.descricao__texto{
+    color: var(--branco-pricipal);
+}
+
+@media screen and (max-width : 768px) {
+    .container{
+        display: block;
+        background-image: none;
+    }
+
+
+.container__caixa{
+    margin: 2rem
+}
+    
+    
+    .container__imagem{
+        width: 50vw;
+    }
+
+    .secundario{
+        text-align: center;
+        margin: 0;
+    }
+
+    .secumdario_imagem{
+        width: 50vw;
+    }
+}
 
